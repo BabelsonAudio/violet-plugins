@@ -3,6 +3,38 @@
   "updated": "2026-12-04",
   "plugins": [
     {
+      "id": "streamdeck",
+      "name": "Elgato Stream Deck",
+      "file": "control_surfaces/streamdeck",
+      "format": "directory",
+      "category": "control_surface",
+      "manufacturer": "Elgato",
+      "version": "1.42.0",
+      "author": "Violet Audio",
+      "license": "MIT",
+      "platforms": [
+        "win_x64",
+        "linux_x64",
+        "linux_arm64"
+      ],
+      "min_openavc_version": "0.37.0",
+      "capabilities": [
+        "state_read",
+        "state_write",
+        "variable_write",
+        "event_emit",
+        "event_subscribe",
+        "macro_execute",
+        "device_command",
+        "usb_access",
+        "network_listen",
+        "http_endpoints"
+      ],
+      "has_native_dependencies": true,
+      "verified": true,
+      "description": "Use Elgato Stream Deck hardware as a physical control surface."
+    },
+    {
       "id": "audio_player",
       "name": "Audio Player",
       "file": "utility/audio_player",
