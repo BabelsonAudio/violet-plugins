@@ -44,6 +44,27 @@
       "has_native_dependencies": false,
       "verified": false,
       "description": "Countdown, clock, song time and messages for the stage, on any panel or phone."
+    },
+    {
+      "id": "wireless_mics",
+      "name": "Wireless Mics",
+      "file": "utility/wireless_mics",
+      "format": "directory",
+      "category": "integration",
+      "version": "1.0.0",
+      "author": "Violet Audio",
+      "license": "MIT",
+      "platforms": [
+        "all"
+      ],
+      "min_openavc_version": "0.10.3",
+      "capabilities": [
+        "state_read",
+        "state_write"
+      ],
+      "has_native_dependencies": false,
+      "verified": false,
+      "description": "Battery, RF and mute of Shure and Sennheiser wireless packs, with an alert before one runs out."
     }
   ]
 }

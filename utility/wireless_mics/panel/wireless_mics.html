@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; height: 100%; background: #15151c; color: #e6e6ef;
+    font-family: Inter, -apple-system, system-ui, sans-serif; overflow: auto }
+  body { padding: 8px; box-sizing: border-box; display: grid; gap: 6px;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); align-content: start }
+  .mic { background: #1e1e28; border: 1px solid #2e2e3c; border-radius: 8px; padding: 8px 10px }
+  .mic.warn { border-color: #fbbf24 } .mic.alarm { border-color: #f87171; background: #2a1a1e }
+  .top { display: flex; justify-content: space-between; gap: 6px; font-size: 13px }
+  .name { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+  .ch { color: #a9a9bb }
+  .bar { height: 6px; background: #30303f; border-radius: 3px; margin: 7px 0 5px; overflow: hidden }
+  .bar i { display: block; height: 100%; background: #4ade80 }
+  .warn .bar i { background: #fbbf24 } .alarm .bar i { background: #f87171 }
+  .low { display: flex; justify-content: space-between; font-size: 12px; color: #a9a9bb;
+    font-variant-numeric: tabular-nums }
+  .muted { color: #f87171; font-weight: 600 }
+  .off { opacity: .5 }
+  .empty { grid-column: 1 / -1; color: #a9a9bb; font-size: 13px; text-align: center; padding: 16px }
+</style>
+</head>
+<body>
+<script>
+  let mics = []
+
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
+
+  function card(m) {
+    if (!m.online) return `<div class="mic off"><div class="top"><span class="name">${esc(m.rx)}</span></div><div class="low">no answer</div></div>`
+
+    const ch = m.console ? `ch ${m.console}` : `rx ${m.ch}`
+    const left = !m.pack ? 'no pack' : m.minutes != null ? `${Math.floor(m.minutes / 60)}:${String(m.minutes % 60).padStart(2, '0')} h` : `${m.battery} %`
+    const right = m.muted ? '<span class="muted">MUTE</span>' : m.rf ? `RF ${esc(m.rf)}` : ''
+    return `<div class="mic ${m.level || ''} ${m.pack ? '' : 'off'}">
+      <div class="top"><span class="name">${esc(m.name)}</span><span class="ch">${ch}</span></div>
+      <div class="bar"><i style="width:${m.battery || 0}%"></i></div>
+      <div class="low"><span>${left}</span>${right}</div></div>`
+  }
+
+  function render() {
+    document.body.innerHTML = mics.length ? mics.map(card).join('')
+      : '<div class="empty">No receivers yet: add them in the Wireless Mics plugin settings.</div>'
+  }
+
+  function take(value) {
+    try { mics = JSON.parse(value || '[]') } catch { mics = [] }
+    render()
+  }
+
+  window.addEventListener('message', e => {
+    const msg = e.data
+    if (msg.type === 'openavc:init') take((msg.state || {})['plugin.wireless_mics.mics'])
+    else if (msg.type === 'openavc:state' && msg.key === 'plugin.wireless_mics.mics') take(msg.value)
+  })
+</script>
+</body>
+</html>

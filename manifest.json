@@ -2,7 +2,7 @@
   "_meta": {
     "generator_version": "1.0.0",
     "schema_version": "1",
-    "total_plugins": 2
+    "total_plugins": 3
   },
   "plugins": {
     "audio_player": {
@@ -18,6 +18,15 @@
         "utility/stage_timer/panel/stage_timer.html": "e9e09ea702243e18dbfaad5615542374c9aab10b319962497c3fbc3c2b6c7ef3",
         "utility/stage_timer/plugin.json": "1cc86e5dd2b546275ad4bc5cb80158b3d65d64e0c46bdd038599f3e411b1de4d",
         "utility/stage_timer/stage_timer_plugin.py": "67611006d79e41a9519d81950977cc32e18eeab9de108c6ced2997530b7a0a11"
+      }
+    },
+    "wireless_mics": {
+      "files": {
+        "utility/wireless_mics/README.md": "096efe27b9d248b6d6bad6dc97fa64dda2eab5baff51f19d9c6268ba3e08e9a1",
+        "utility/wireless_mics/panel/wireless_mics.html": "e88a307a28908d1e5d612cda6788dd835a063c4c503b1069bf2b133e24ef816a",
+        "utility/wireless_mics/plugin.json": "5eebca251a7034da99df7b583bf9916ac2b97a1dff5311fcd846bbcbfc7e69fd",
+        "utility/wireless_mics/receivers.py": "eaa042e05a80124ec8d5743fad4d67e9b4382969e597daa8a25ab9f15b9e5359",
+        "utility/wireless_mics/wireless_mics_plugin.py": "abcaab938e6d1aa0cc03a8eea685c24e3c9b7b35198e7b2ee0f71c2feef34e64"
       }
     }
   }
