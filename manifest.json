@@ -2,7 +2,7 @@
   "_meta": {
     "generator_version": "1.0.0",
     "schema_version": "1",
-    "total_plugins": 3
+    "total_plugins": 6
   },
   "plugins": {
     "audio_player": {
@@ -12,12 +12,33 @@
         "utility/audio_player/plugin.json": "7d04ac5655d09c1b562154d2d6c6cdd5a1130f6584c9a3e10b5dec545c4f6f38"
       }
     },
+    "dante": {
+      "files": {
+        "integrations/dante/channel_keys.py": "bd7100d6ce7ec65a6b6b56d7bfc45ab59290729036994fd99e56b68e34418266",
+        "integrations/dante/dante_plugin.py": "5cf5d7e4b30e3f7e39702494caede91f94003de3dcd83acf29ced38531667e50",
+        "integrations/dante/plugin.json": "fa06ebcd4530c507130c7d942627c22f42540c817db5163098340e849e8ed709",
+        "integrations/dante/routing.py": "066197c6c3c32a4fd7739d6d1c8b3ad98d7891ee69f4691c5637f731f28433d4"
+      }
+    },
+    "mqtt": {
+      "files": {
+        "integrations/mqtt/mqtt_bridge_plugin.py": "97a19e9959974fdd843f311b6fe688f4992175b5f3a7c33f7686169b0d1789e4",
+        "integrations/mqtt/plugin.json": "c9e19d20736efe9f5a5a73936a936144857e8d310aaa2f36e905fdc49437d47c"
+      }
+    },
     "stage_timer": {
       "files": {
         "utility/stage_timer/README.md": "c6aff0233b00e24486fd7eff1bafabedb057568b23fbd70c6a10835b2d9ab2e2",
         "utility/stage_timer/panel/stage_timer.html": "e9e09ea702243e18dbfaad5615542374c9aab10b319962497c3fbc3c2b6c7ef3",
         "utility/stage_timer/plugin.json": "1cc86e5dd2b546275ad4bc5cb80158b3d65d64e0c46bdd038599f3e411b1de4d",
         "utility/stage_timer/stage_timer_plugin.py": "67611006d79e41a9519d81950977cc32e18eeab9de108c6ced2997530b7a0a11"
+      }
+    },
+    "venue_schedule": {
+      "files": {
+        "utility/venue_schedule/README.md": "a1cc8b7239ea39e90ea176e25b041743202c4a07db0de324bc4cb4abfd4fc0d3",
+        "utility/venue_schedule/plugin.json": "143e93d2434936e0eee4034ab062f91f0772721134095a39c04f0b23b043f8fa",
+        "utility/venue_schedule/venue_schedule_plugin.py": "4540ff743d610371c1917b57c458a2651d4fdefe8004e400296d9ea154a65feb"
       }
     },
     "wireless_mics": {

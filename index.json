@@ -65,6 +65,77 @@
       "has_native_dependencies": false,
       "verified": false,
       "description": "Battery, RF and mute of Shure and Sennheiser wireless packs, with an alert before one runs out."
+    },
+    {
+      "id": "mqtt",
+      "name": "MQTT Bridge",
+      "file": "integrations/mqtt",
+      "format": "directory",
+      "category": "integration",
+      "version": "1.4.2",
+      "author": "Violet Audio",
+      "license": "MIT",
+      "platforms": [
+        "all"
+      ],
+      "min_openavc_version": "0.9.0",
+      "capabilities": [
+        "state_read",
+        "state_write",
+        "variable_write",
+        "event_emit",
+        "event_subscribe",
+        "device_command",
+        "macro_execute"
+      ],
+      "has_native_dependencies": false,
+      "verified": false,
+      "description": "Bridge dMix Companion state to and from an MQTT broker for BMS, IoT, and Home Assistant integration."
+    },
+    {
+      "id": "dante",
+      "name": "Dante DDM",
+      "file": "integrations/dante",
+      "format": "directory",
+      "category": "integration",
+      "version": "1.2.6",
+      "author": "Violet Audio",
+      "license": "MIT",
+      "platforms": [
+        "all"
+      ],
+      "min_openavc_version": "0.3.0",
+      "capabilities": [
+        "state_read",
+        "state_write",
+        "event_emit",
+        "event_subscribe"
+      ],
+      "has_native_dependencies": false,
+      "verified": false,
+      "description": "Audio routing via Dante Domain Manager or Dante Director Professional."
+    },
+    {
+      "id": "venue_schedule",
+      "name": "Venue Schedule",
+      "file": "utility/venue_schedule",
+      "format": "directory",
+      "category": "utility",
+      "version": "1.0.0",
+      "author": "Violet Audio",
+      "license": "MIT",
+      "platforms": [
+        "all"
+      ],
+      "min_openavc_version": "0.10.3",
+      "capabilities": [
+        "state_read",
+        "state_write",
+        "macro_execute"
+      ],
+      "has_native_dependencies": false,
+      "verified": false,
+      "description": "Opens and closes the venue on its days: a macro at opening time, another at closing time."
     }
   ]
 }
