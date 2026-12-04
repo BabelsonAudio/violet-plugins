@@ -2,7 +2,7 @@
   "_meta": {
     "generator_version": "1.0.0",
     "schema_version": "1",
-    "total_plugins": 6
+    "total_plugins": 8
   },
   "plugins": {
     "audio_player": {
@@ -26,6 +26,27 @@
         "integrations/mqtt/plugin.json": "c9e19d20736efe9f5a5a73936a936144857e8d310aaa2f36e905fdc49437d47c"
       }
     },
+    "present": {
+      "files": {
+        "integrations/present/README.md": "790347d56c5f6575b203ed6ecd04464928b3d8ff07c0820d6c2d4d154d33f882",
+        "integrations/present/display_records.py": "a4afee1b75175846f52e5cdc21001c71a157fc7bd34a151ec205a0402e856d53",
+        "integrations/present/encoders.py": "bdfe251ec4a32f253707bb289ddabadee0e73105b6fea35cf1b9372ffe5a6483",
+        "integrations/present/enum_outputs.ps1": "e28f4e5ffa9f214178242181134e3b358b858c4858bd4d2ec4d5d34c8633b5e9",
+        "integrations/present/hostoutputs.py": "cda3fe37f70dad3968eea3bb74b589f83511642bb2b0eff6c0d06b7e6b39aaa6",
+        "integrations/present/join_address.py": "940ae7324d4b39ba0100e84e7619375adc8a1c1035214021f9e6fea3c2ccfce9",
+        "integrations/present/kiosk.py": "a8d26539cd7ea223deddfc9f5bd09822abddef718bb31029a71a94da0f8d0cb9",
+        "integrations/present/output.py": "96503819ab50e9c58136beb171dd957b25eb44f9c9c99707d8b4dc9749ccbacb",
+        "integrations/present/panel/connect.css": "79ed80bc24f53a7faeda87f7a518e7e4c49c375d0c72c00e056ebfca46ec48cd",
+        "integrations/present/panel/connect.html": "8d03d59d4169a618cde20f5d7768b7fe26a49b8e80fba2049d2d991e4db82f56",
+        "integrations/present/panel/connect.js": "b5de482c4568e37e2e54cf077e05d94b41a1f55ea63fc803f12aa7f59cb67638",
+        "integrations/present/panel/display.css": "ccd82db9c734a00ca4eee1eb17cba03e2078c4d030df7aadd312791dc1970dcb",
+        "integrations/present/panel/display.html": "74c971a0529923fa81f60a5629dcee72cc14d895faef2e4818216f2033e4074c",
+        "integrations/present/panel/display.js": "85e2164a5263daf6317655d3253e35d9bff953b50205bbe1cbf23e987f52f94b",
+        "integrations/present/plugin.json": "2726530fba1c5e76bf91e90f7716b9f737d6f9a3e16ac689b7ebf74fec8964be",
+        "integrations/present/present_plugin.py": "c4b99c9b91026642e5d6ec68a3162072b67a73621615b5cc11c55ed72c9a0e4d",
+        "integrations/present/sidecar.py": "bc38f72080b349fcbea31889453efab8d562f0aaefd927c233320fc071e29756"
+      }
+    },
     "stage_timer": {
       "files": {
         "utility/stage_timer/README.md": "c6aff0233b00e24486fd7eff1bafabedb057568b23fbd70c6a10835b2d9ab2e2",
@@ -39,6 +60,22 @@
         "utility/venue_schedule/README.md": "a1cc8b7239ea39e90ea176e25b041743202c4a07db0de324bc4cb4abfd4fc0d3",
         "utility/venue_schedule/plugin.json": "143e93d2434936e0eee4034ab062f91f0772721134095a39c04f0b23b043f8fa",
         "utility/venue_schedule/venue_schedule_plugin.py": "4540ff743d610371c1917b57c458a2651d4fdefe8004e400296d9ea154a65feb"
+      }
+    },
+    "video_panel": {
+      "files": {
+        "integrations/video_panel/README.md": "5b5f4b3c471ea1156c0d87a2a16879620818ebadc39ad1da8f63337f525f6e13",
+        "integrations/video_panel/panel/hls.light.min.js": "839aa4ef944a01ed62b07f0f5deeb323732e8fc0e93f1d725c01e73dc2d615b1",
+        "integrations/video_panel/panel/hls.light.min.js.LICENSE": "ca8773cf798c7ed997d4dd7c8e23c348699f8d5b7462636694cc14de6cda12db",
+        "integrations/video_panel/panel/video_stream.css": "1cd83274d3b4ac754c46426c88f425e945430a6e219d43bd51e985dbd25e95fc",
+        "integrations/video_panel/panel/video_stream.html": "84a4e946531f0aaf4d590d787c4b3eed21b20e11563c7a7c2c98932cd79cc4c9",
+        "integrations/video_panel/panel/video_stream.js": "6d1103ac4457dff4b2744dae46e43771b91194cfbb8f6934e80e5c2d9f70fd83",
+        "integrations/video_panel/plugin.json": "8aaf0f8f26332795a5af31e407236438230757dfd6c52a0aceed94be233193e8",
+        "integrations/video_panel/preview_sources.py": "a750823f25d11c7944d0ca1fd7b6e37f573eb073ae8941135498e37fb4304231",
+        "integrations/video_panel/sidecar.py": "9f7070d8042540902a9216e06fbb41994b00540205022b69ce44f62d8edc7a66",
+        "integrations/video_panel/stream_records.py": "b4156c2938e787b5c027e09982c2d1cf7b3cd596fe5de6781bfd4db3bada1ead",
+        "integrations/video_panel/transcode.py": "6404d99e5e27c0d1a64364b0a79cc3860763b66b1ccefa8b0b8c3609bb0492fe",
+        "integrations/video_panel/video_panel_plugin.py": "7bd2216dd63e613ffba720823a3d24159edbf21a900c328d5418851f17ebfa9a"
       }
     },
     "wireless_mics": {

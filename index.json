@@ -136,6 +136,59 @@
       "has_native_dependencies": false,
       "verified": false,
       "description": "Opens and closes the venue on its days: a macro at opening time, another at closing time."
+    },
+    {
+      "id": "video_panel",
+      "name": "Video Panel",
+      "file": "integrations/video_panel",
+      "format": "directory",
+      "category": "integration",
+      "version": "0.23.5",
+      "author": "Violet Audio",
+      "license": "MIT",
+      "platforms": [
+        "win_x64",
+        "linux_x64",
+        "linux_arm64"
+      ],
+      "min_openavc_version": "0.37.0",
+      "capabilities": [
+        "state_read",
+        "state_write",
+        "event_emit",
+        "network_listen",
+        "http_endpoints"
+      ],
+      "has_native_dependencies": true,
+      "verified": false,
+      "description": "Show H.264 and H.265 video streams (IP cameras and other RTSP sources) on the panel."
+    },
+    {
+      "id": "present",
+      "name": "Present",
+      "file": "integrations/present",
+      "format": "directory",
+      "category": "integration",
+      "version": "0.7.6",
+      "author": "Violet Audio",
+      "license": "MIT",
+      "platforms": [
+        "win_x64",
+        "linux_x64",
+        "linux_arm64"
+      ],
+      "min_openavc_version": "0.25.0",
+      "capabilities": [
+        "state_read",
+        "state_write",
+        "event_emit",
+        "network_listen",
+        "http_endpoints",
+        "guest_endpoints"
+      ],
+      "has_native_dependencies": true,
+      "verified": false,
+      "description": "Wireless presentation: share a laptop screen from the browser to the space's displays."
     }
   ]
 }
