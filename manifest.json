@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "generator_version": "1.0.0",
+    "schema_version": "1",
+    "total_plugins": 1
+  },
+  "plugins": {
+    "audio_player": {
+      "files": {
+        "utility/audio_player/README.md": "f0b3f258f1a5e0ad8cd8d41c2790c1b0085d84e1ee89c280f40246d004566211",
+        "utility/audio_player/audio_player_plugin.py": "584dd828337e5700195b762439c27254c58beb63dfd4ebc064cb51c39022fb09",
+        "utility/audio_player/plugin.json": "7d04ac5655d09c1b562154d2d6c6cdd5a1130f6584c9a3e10b5dec545c4f6f38"
+      }
+    }
+  }
+}

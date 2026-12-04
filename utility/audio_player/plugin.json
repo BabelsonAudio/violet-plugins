@@ -1,0 +1,13 @@
+{
+  "id": "audio_player",
+  "name": "Audio Player",
+  "version": "0.4.1",
+  "author": "Violet Audio",
+  "description": "Play sound effects through panels. Upload audio in Project → Assets, then trigger from macros or scripts.",
+  "category": "utility",
+  "license": "MIT",
+  "platforms": ["all"],
+  "min_openavc_version": "0.10.3",
+  "capabilities": ["state_read", "state_write"],
+  "dependencies": []
+}
