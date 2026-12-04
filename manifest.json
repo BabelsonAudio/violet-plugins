@@ -2,7 +2,7 @@
   "_meta": {
     "generator_version": "1.0.0",
     "schema_version": "1",
-    "total_plugins": 1
+    "total_plugins": 2
   },
   "plugins": {
     "audio_player": {
@@ -10,6 +10,14 @@
         "utility/audio_player/README.md": "f0b3f258f1a5e0ad8cd8d41c2790c1b0085d84e1ee89c280f40246d004566211",
         "utility/audio_player/audio_player_plugin.py": "584dd828337e5700195b762439c27254c58beb63dfd4ebc064cb51c39022fb09",
         "utility/audio_player/plugin.json": "7d04ac5655d09c1b562154d2d6c6cdd5a1130f6584c9a3e10b5dec545c4f6f38"
+      }
+    },
+    "stage_timer": {
+      "files": {
+        "utility/stage_timer/README.md": "c6aff0233b00e24486fd7eff1bafabedb057568b23fbd70c6a10835b2d9ab2e2",
+        "utility/stage_timer/panel/stage_timer.html": "e9e09ea702243e18dbfaad5615542374c9aab10b319962497c3fbc3c2b6c7ef3",
+        "utility/stage_timer/plugin.json": "1cc86e5dd2b546275ad4bc5cb80158b3d65d64e0c46bdd038599f3e411b1de4d",
+        "utility/stage_timer/stage_timer_plugin.py": "67611006d79e41a9519d81950977cc32e18eeab9de108c6ced2997530b7a0a11"
       }
     }
   }

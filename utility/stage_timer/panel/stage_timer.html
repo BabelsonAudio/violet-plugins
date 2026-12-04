@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; height: 100%; background: #15151c; color: #e6e6ef;
+    font-family: Inter, -apple-system, system-ui, sans-serif; overflow: hidden }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 3vmin; text-align: center; font-variant-numeric: tabular-nums }
+  .label { font-size: 9vmin; color: #a9a9bb }
+  .countdown { font-size: 30vmin; font-weight: 700; line-height: 1 }
+  .ok { color: #4ade80 } .amber { color: #fbbf24 } .red, .over { color: #f87171 }
+  .over { animation: blink 1s steps(2) infinite }
+  @keyframes blink { 50% { opacity: .55 } }
+  .row { display: flex; gap: 8vmin; font-size: 10vmin; color: #a9a9bb }
+  .row b { color: #e6e6ef; font-weight: 600 }
+  .message { font-size: 11vmin; font-weight: 700; color: #15151c; background: #a78bfa;
+    padding: 1vmin 5vmin; border-radius: 2vmin }
+  [hidden] { display: none !important }
+</style>
+</head>
+<body>
+  <div class="label" id="label"></div>
+  <div class="countdown" id="big"></div>
+  <div class="row" id="row"><span id="clock"></span><span><b id="song"></b> <span id="songTime"></span></span></div>
+  <div class="message" id="message" hidden></div>
+<script>
+  const P = 'plugin.stage_timer.'
+  const state = {}
+  let show = 'everything'
+
+  const $ = id => document.getElementById(id)
+
+  function mmss(s) {
+    const a = Math.abs(s), h = Math.floor(a / 3600), m = Math.floor(a / 60) % 60, sec = a % 60
+    const body = h ? `${h}:${String(m).padStart(2, '0')}` : `${m}`
+    return `${s < 0 ? '+' : ''}${body}:${String(sec).padStart(2, '0')}`
+  }
+
+  // the big line and the small one above it, by what the element shows
+  function parts() {
+    const timer = typeof state.countdown === 'number'
+    if (show === 'clock') return [state.clock, '', '']
+    if (show === 'song') return [state.song_time || '', state.song || '', '']
+    if (show === 'countdown') return timer ? [mmss(state.countdown), state.label, state.level] : ['', '', '']
+    return timer ? [mmss(state.countdown), state.label, state.level] : [state.clock, '', '']
+  }
+
+  function render() {
+    const [big, label, level] = parts()
+    const timer = typeof state.countdown === 'number'
+
+    $('big').textContent = big || ''
+    $('big').className = `countdown ${level}`
+    $('label').textContent = label || ''
+    $('label').hidden = !label
+
+    // everything: the clock (when the big line isn't already it) and the song underneath
+    $('row').hidden = show !== 'everything'
+    $('clock').hidden = !timer
+    $('clock').textContent = state.clock || ''
+    $('song').textContent = state.song || ''
+    $('songTime').textContent = state.song ? state.song_time || '' : ''
+
+    $('message').textContent = state.message || ''
+    $('message').hidden = !state.message
+  }
+
+  window.addEventListener('message', e => {
+    const msg = e.data
+    if (msg.type === 'openavc:init') {
+      show = (msg.config && msg.config.show) || 'everything'
+      for (const [k, v] of Object.entries(msg.state || {})) if (k.startsWith(P)) state[k.slice(P.length)] = v
+      render()
+    } else if (msg.type === 'openavc:state' && msg.key.startsWith(P)) {
+      state[msg.key.slice(P.length)] = msg.value
+      render()
+    }
+  })
+</script>
+</body>
+</html>

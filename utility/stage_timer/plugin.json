@@ -1,0 +1,13 @@
+{
+  "id": "stage_timer",
+  "name": "Stage Timer",
+  "version": "1.0.0",
+  "author": "Violet Audio",
+  "description": "Countdown, clock, song time and messages for the stage, on any panel or phone.",
+  "category": "utility",
+  "license": "MIT",
+  "platforms": ["all"],
+  "min_openavc_version": "0.10.3",
+  "capabilities": ["state_read", "state_write", "macro_execute"],
+  "dependencies": []
+}

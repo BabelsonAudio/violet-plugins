@@ -11,12 +11,39 @@
       "version": "0.4.1",
       "author": "Violet Audio",
       "license": "MIT",
-      "platforms": ["all"],
+      "platforms": [
+        "all"
+      ],
       "min_openavc_version": "0.10.3",
-      "capabilities": ["state_read", "state_write"],
+      "capabilities": [
+        "state_read",
+        "state_write"
+      ],
       "has_native_dependencies": false,
       "verified": false,
       "description": "Play sound effects through panels. Upload audio in Project → Assets, then trigger from macros or scripts."
+    },
+    {
+      "id": "stage_timer",
+      "name": "Stage Timer",
+      "file": "utility/stage_timer",
+      "format": "directory",
+      "category": "utility",
+      "version": "1.0.0",
+      "author": "Violet Audio",
+      "license": "MIT",
+      "platforms": [
+        "all"
+      ],
+      "min_openavc_version": "0.10.3",
+      "capabilities": [
+        "state_read",
+        "state_write",
+        "macro_execute"
+      ],
+      "has_native_dependencies": false,
+      "verified": false,
+      "description": "Countdown, clock, song time and messages for the stage, on any panel or phone."
     }
   ]
 }
